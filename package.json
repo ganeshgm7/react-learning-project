@@ -1,0 +1,36 @@
+{
+  "name": "react-learning-project",
+  "version": "1.0.0",
+  "description": "A project to learn frontend development with React and compare it with other frameworks like Angular.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "keywords": [
+    "react",
+    "frontend",
+    "javascript",
+    "learning",
+    "angular"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-scripts": "5.0.0",
+    "react-router-dom": "^6.0.0"
+  },
+  "devDependencies": {},
+  "homepage": "https://github.com/yourusername/react-learning-project#readme",
+  "bugs": {
+    "url": "https://github.com/yourusername/react-learning-project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/react-learning-project.git"
+  }
+}
